@@ -1,6 +1,6 @@
 {
   "slug": "S02_dashboard",
-  "publication_ready": false,
+  "publication_ready": true,
   "sha256": {
     "videos/MedInfoAI_S02_dashboard.mp4": "e7643aa2bf1ab5a5d209dd56ea4b31ebad1ec728236e9e6684d639e41597befb",
     "videos/4x5/MedInfoAI_S02_dashboard_4x5.mp4": "747b9373ca71ce1da029c13791910e741b7feb33ad342f61d3c9643d9edcdc14"

@@ -1,6 +1,6 @@
 {
   "slug": "S10_magazine",
-  "publication_ready": false,
+  "publication_ready": true,
   "sha256": {
     "videos/MedInfoAI_S10_magazine.mp4": "dd2b19d9c84e7c3b9344630a4b203afe00d32afd343ec1d4075b0201d2841e09",
     "videos/4x5/MedInfoAI_S10_magazine_4x5.mp4": "601a1e0761fc144f0cdf0d880da34c0e62601741d85ac098223a90be6fcb85b2"

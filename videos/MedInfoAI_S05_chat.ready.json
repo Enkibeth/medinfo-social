@@ -1,6 +1,6 @@
 {
   "slug": "S05_chat",
-  "publication_ready": false,
+  "publication_ready": true,
   "sha256": {
     "videos/MedInfoAI_S05_chat.mp4": "6ddd109e81509ffff5d97b598d5cd7848221b9fc86814a21609637488a4b76be",
     "videos/4x5/MedInfoAI_S05_chat_4x5.mp4": "b15e8eaf10acd921f978e0db8a4d3e0a4b47d8af6f56c06688e0ab724c031046"

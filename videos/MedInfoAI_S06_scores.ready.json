@@ -1,6 +1,6 @@
 {
   "slug": "S06_scores",
-  "publication_ready": false,
+  "publication_ready": true,
   "sha256": {
     "videos/MedInfoAI_S06_scores.mp4": "3a62ed14b326682a62093d01554abd3f4e5b774dee43011ccb211ff03c1da805",
     "videos/4x5/MedInfoAI_S06_scores_4x5.mp4": "7de81521f709f1e57efb75f444f396f667dafe0d180119ccc78b94803b8a6075"
