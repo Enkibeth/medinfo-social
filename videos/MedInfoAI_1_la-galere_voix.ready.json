@@ -1,6 +1,6 @@
 {
   "slug": "1_la-galere_voix",
-  "publication_ready": false,
+  "publication_ready": true,
   "sha256": {
     "videos/MedInfoAI_1_la-galere_voix.mp4": "ae9c2f1a5c9531ed600af8d66e41b9aeb61bb8218363e66a75bb3d0e3f14a71c",
     "videos/4x5/MedInfoAI_1_la-galere_voix_4x5.mp4": "43de578d689928410015d89750b64d638f4d136b724c4611950874f6ff5ae662"
